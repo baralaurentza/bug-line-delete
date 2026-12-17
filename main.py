@@ -32,10 +32,12 @@ LINE = (
 )
 
 
-# Revision: "my file" kept over "my draft" (drafts
-# invite autosave arguments); the plain hyphen
-# reads like a real ticket subject, unlike an em
-# dash, which would announce the joke too early.
+# Revision tonight: counted the beats again after
+# rejection - clicked, confirmed, typed DELETE is
+# three separate chances to stop, and he took none
+# of them. "My file" stays over "my draft" because
+# drafts invite autosave arguments; the plain
+# hyphen reads like a real ticket subject.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
